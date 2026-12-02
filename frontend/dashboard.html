@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - MindfulScroll</title>
+  <meta name="description" content="Your saved analyses, usage statistics and weekly trends.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#4b3fc4"/><path d="M8 19a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="19" r="2.4" fill="#fff"/></svg>MindfulScroll</a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="usage.html">Usage Analysis</a></li>
+      <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+
+<div class="container">
+  <div class="page-head">
+    <div><h1>Dashboard</h1><p class="muted" style="margin:.4rem 0 0" id="updated-at">Your saved analyses and trends.</p></div>
+    <div class="hero-actions" style="margin:0">
+      <a class="btn btn-primary btn-small" href="usage.html">New analysis</a>
+      <button class="btn btn-ghost btn-small" id="refresh-btn" type="button">Refresh</button>
+    </div>
+  </div>
+
+  <div id="dash-state" class="panel state" role="status">Loading your data...</div>
+
+  <div id="dash-content" class="hidden">
+    <div class="stat-grid" id="stat-grid"></div>
+    <div class="dash-grid">
+      <section class="panel"><h2>Latest analysis</h2><div id="latest-panel"></div></section>
+      <section class="panel"><h2>Recent usage</h2><div class="chart" id="trend-chart"></div><div class="legend" id="trend-legend"></div></section>
+    </div>
+    <div class="dash-grid even">
+      <section class="panel"><h2>Usage patterns</h2><div class="chart" id="donut-chart" style="max-width:320px;margin-inline:auto"></div><div class="legend" id="donut-legend"></div></section>
+      <section class="panel"><h2>Weekly trends</h2><div class="table-wrap" id="weekly-table"></div></section>
+    </div>
+    <section class="panel"><h2>Recent analyses</h2><div class="table-wrap" id="history-table"></div></section>
+  </div>
+  <p class="small-print" style="margin-top:1.5rem">Categories are experimental usage-pattern estimates from a model trained on synthetic data. They are not a diagnosis.</p>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#4b3fc4"/><path d="M8 19a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="19" r="2.4" fill="#fff"/></svg>MindfulScroll</a>
+      <p>A college mini project exploring digital well-being for teenagers. It gives an experimental usage-pattern estimate and supportive ideas. It is not a medical tool and does not diagnose addiction.</p>
+    </div>
+    <div>
+      <p><a href="index.html">Home</a> &nbsp; <a href="usage.html">Usage Analysis</a> &nbsp; <a href="dashboard.html">Dashboard</a></p>
+      <p>If you ever feel overwhelmed, talk to a trusted adult, friend or school counselor.</p>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

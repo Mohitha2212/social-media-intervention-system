@@ -1,0 +1,48 @@
+{
+  "trained_at": "2026-10-23T04:38:53+00:00",
+  "features": [
+    "total_usage_minutes",
+    "sessions",
+    "avg_session_minutes",
+    "late_night_minutes",
+    "study_time_minutes",
+    "usage_spikes"
+  ],
+  "classes": [
+    "Low Concern",
+    "Moderate Concern",
+    "Needs Attention"
+  ],
+  "algorithm": "RandomForestClassifier",
+  "rows": 3000,
+  "test_accuracy": 0.8717,
+  "test_macro_f1": 0.8711,
+  "cv_accuracy_mean": 0.8525,
+  "confusion_matrix": [
+    [
+      199,
+      21,
+      0
+    ],
+    [
+      27,
+      153,
+      15
+    ],
+    [
+      0,
+      14,
+      171
+    ]
+  ],
+  "feature_importances": {
+    "total_usage_minutes": 0.2503,
+    "sessions": 0.1477,
+    "avg_session_minutes": 0.0444,
+    "late_night_minutes": 0.2998,
+    "study_time_minutes": 0.1538,
+    "usage_spikes": 0.104
+  },
+  "sklearn_version": "1.9.1",
+  "data_note": "Trained on SYNTHETIC data. Experimental usage-pattern estimate, not a diagnosis."
+}

@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "4d96360da2264f51901c3bb0072f1738",
+      "timestamp": "2026-10-23T04:42:02+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "6d6078764fcb48e0a7f28f77a0a85aab",
+      "timestamp": "2026-10-23T04:43:25+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "db00b18816af4888bf036183e3f282f9",
+      "timestamp": "2026-10-23T04:44:19+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "5c2ee53ff0b94d12b408cf5d9f8e9519",
+      "timestamp": "2026-10-23T04:50:13+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "25d0385074274345bb7fe533931c04bc",
+      "timestamp": "2026-10-23T05:09:21+00:00",
+      "inputs": {
+        "total_usage_minutes": 100.0,
+        "sessions": 5,
+        "avg_session_minutes": 20.0,
+        "late_night_minutes": 30.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 2
+      },
+      "category": "Low Concern",
+      "confidence": 0.6899,
+      "probabilities": {
+        "Low Concern": 0.6899,
+        "Moderate Concern": 0.3054,
+        "Needs Attention": 0.0047
+      }
+    },
+    {
+      "id": "a9e19ac215bd4ca481e71e23ca379aa0",
+      "timestamp": "2026-10-23T05:52:03+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "a463fb1ba8cb46ca9ad3d8e916379ae2",
+      "timestamp": "2026-10-23T08:17:22+00:00",
+      "inputs": {
+        "total_usage_minutes": 300.0,
+        "sessions": 25,
+        "avg_session_minutes": 12.0,
+        "late_night_minutes": 90.0,
+        "study_time_minutes": 30.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.6942,
+      "probabilities": {
+        "Low Concern": 0.0011,
+        "Moderate Concern": 0.3047,
+        "Needs Attention": 0.6942
+      }
+    },
+    {
+      "id": "92f5eef7bb4540c7ac0a6608a4cca468",
+      "timestamp": "2026-10-23T08:21:14+00:00",
+      "inputs": {
+        "total_usage_minutes": 60.0,
+        "sessions": 5,
+        "avg_session_minutes": 12.0,
+        "late_night_minutes": 5.0,
+        "study_time_minutes": 180.0,
+        "usage_spikes": 1
+      },
+      "category": "Low Concern",
+      "confidence": 0.9933,
+      "probabilities": {
+        "Low Concern": 0.9933,
+        "Moderate Concern": 0.0067,
+        "Needs Attention": 0.0
+      }
+    },
+    {
+      "id": "e887f25c978f498483edbf1836a60658",
+      "timestamp": "2026-10-23T08:28:18+00:00",
+      "inputs": {
+        "total_usage_minutes": 90.0,
+        "sessions": 5,
+        "avg_session_minutes": 12.0,
+        "late_night_minutes": 60.0,
+        "study_time_minutes": 30.0,
+        "usage_spikes": 1
+      },
+      "category": "Low Concern",
+      "confidence": 0.5706,
+      "probabilities": {
+        "Low Concern": 0.5706,
+        "Moderate Concern": 0.3871,
+        "Needs Attention": 0.0422
+      }
+    },
+    {
+      "id": "dbd7137f5a484097b48b6f213bc01616",
+      "timestamp": "2026-10-23T08:37:22+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "d2531ae3debd460a8a57d477a656d9e1",
+      "timestamp": "2026-10-23T08:38:21+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "2dad83339dff49e9b2ec6840a4b34ac9",
+      "timestamp": "2026-10-23T08:39:29+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "19b37ff1e4844863a1342457897e4c93",
+      "timestamp": "2026-10-23T08:41:13+00:00",
+      "inputs": {
+        "total_usage_minutes": 60.0,
+        "sessions": 5,
+        "avg_session_minutes": 12.0,
+        "late_night_minutes": 5.0,
+        "study_time_minutes": 180.0,
+        "usage_spikes": 1
+      },
+      "category": "Low Concern",
+      "confidence": 0.9933,
+      "probabilities": {
+        "Low Concern": 0.9933,
+        "Moderate Concern": 0.0067,
+        "Needs Attention": 0.0
+      }
+    },
+    {
+      "id": "b2e116d94bf34d3787a263b88c32a5f3",
+      "timestamp": "2026-10-23T09:14:54+00:00",
+      "inputs": {
+        "total_usage_minutes": 60.0,
+        "sessions": 5,
+        "avg_session_minutes": 12.0,
+        "late_night_minutes": 5.0,
+        "study_time_minutes": 180.0,
+        "usage_spikes": 1
+      },
+      "category": "Low Concern",
+      "confidence": 0.9933,
+      "probabilities": {
+        "Low Concern": 0.9933,
+        "Moderate Concern": 0.0067,
+        "Needs Attention": 0.0
+      }
+    },
+    {
+      "id": "23f85c9184954f089e703d4bdad4b3da",
+      "timestamp": "2026-10-23T09:16:15+00:00",
+      "inputs": {
+        "total_usage_minutes": 120.0,
+        "sessions": 8,
+        "avg_session_minutes": 15.0,
+        "late_night_minutes": 10.0,
+        "study_time_minutes": 180.0,
+        "usage_spikes": 1
+      },
+      "category": "Low Concern",
+      "confidence": 0.9933,
+      "probabilities": {
+        "Low Concern": 0.9933,
+        "Moderate Concern": 0.0067,
+        "Needs Attention": 0.0
+      }
+    },
+    {
+      "id": "f4dfde4f00a840e1bdd50ac9dc0fb13a",
+      "timestamp": "2026-10-23T09:23:01+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "247e124ad5a344378a7ccb65728b0393",
+      "timestamp": "2026-10-23T09:27:05+00:00",
+      "inputs": {
+        "total_usage_minutes": 60.0,
+        "sessions": 6,
+        "avg_session_minutes": 7.0,
+        "late_night_minutes": 58.0,
+        "study_time_minutes": 12.0,
+        "usage_spikes": 1
+      },
+      "category": "Low Concern",
+      "confidence": 0.6135,
+      "probabilities": {
+        "Low Concern": 0.6135,
+        "Moderate Concern": 0.3662,
+        "Needs Attention": 0.0203
+      }
+    },
+    {
+      "id": "e7dadda3874749c9b93032a3b3be8965",
+      "timestamp": "2026-10-23T09:30:05+00:00",
+      "inputs": {
+        "total_usage_minutes": 60.0,
+        "sessions": 1,
+        "avg_session_minutes": 60.0,
+        "late_night_minutes": 60.0,
+        "study_time_minutes": 200.0,
+        "usage_spikes": 1
+      },
+      "category": "Low Concern",
+      "confidence": 0.7734,
+      "probabilities": {
+        "Low Concern": 0.7734,
+        "Moderate Concern": 0.2159,
+        "Needs Attention": 0.0106
+      }
+    },
+    {
+      "id": "586492add4274f45b01ccfd7d2fe7da0",
+      "timestamp": "2026-10-24T04:17:15+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "b97a9652fdc64f23b4c56837025b4fbe",
+      "timestamp": "2026-10-24T04:50:14+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "af2b6ea097834a0f9a1ad4a1264afcd3",
+      "timestamp": "2026-10-24T05:03:01+00:00",
+      "inputs": {
+        "total_usage_minutes": 420.0,
+        "sessions": 38,
+        "avg_session_minutes": 11.0,
+        "late_night_minutes": 95.0,
+        "study_time_minutes": 60.0,
+        "usage_spikes": 6
+      },
+      "category": "Needs Attention",
+      "confidence": 0.9919,
+      "probabilities": {
+        "Low Concern": 0.0,
+        "Moderate Concern": 0.0081,
+        "Needs Attention": 0.9919
+      }
+    },
+    {
+      "id": "3ad71f913d164cd2905d9b7b77a985f4",
+      "timestamp": "2026-12-02T19:27:10+00:00",
+      "inputs": {
+        "total_usage_minutes": 60.0,
+        "sessions": 6,
+        "avg_session_minutes": 10.0,
+        "late_night_minutes": 0.0,
+        "study_time_minutes": 240.0,
+        "usage_spikes": 0
+      },
+      "category": "Low Concern",
+      "confidence": 1.0,
+      "probabilities": {
+        "Low Concern": 1.0,
+        "Moderate Concern": 0.0,
+        "Needs Attention": 0.0
+      }
+    }
+  ]
+}

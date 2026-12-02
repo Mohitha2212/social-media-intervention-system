@@ -1,0 +1,10 @@
+# MindfulScroll - Python dependencies
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.5
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.3
+joblib>=1.3
+# Only needed to run tests/test_api.py
+httpx>=0.27
